@@ -1,0 +1,5 @@
+three personal learning goals :
+
+1. Learn to build secure API using Node.js and express.
+2.Gain confidence in working with database.
+3.Improve debbuging skills .
